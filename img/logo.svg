@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a4f8a"/>
+      <stop offset="100%" stop-color="#3b82c4"/>
+    </linearGradient>
+    <linearGradient id="nuvem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cfd8e3"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="400" height="320" rx="24" fill="url(#ceu)"/>
+
+  <g stroke="#1a4f8a" stroke-width="3" fill="none">
+    <circle cx="170" cy="135" r="7" fill="#1a4f8a"/>
+    <circle cx="225" cy="115" r="7" fill="#1a4f8a"/>
+    <circle cx="275" cy="140" r="7" fill="#1a4f8a"/>
+    <circle cx="222" cy="155" r="7" fill="#1a4f8a"/>
+    <line x1="170" y1="135" x2="225" y2="115"/>
+    <line x1="225" y1="115" x2="275" y2="140"/>
+    <line x1="170" y1="135" x2="222" y2="155"/>
+    <line x1="222" y1="155" x2="275" y2="140"/>
+    <line x1="225" y1="115" x2="222" y2="155"/>
+  </g>
+
+  <path d="M95 185 l-18 34 h14 l-10 30 26 -38 h-14 l12 -26z" fill="#ffd54a"/>
+</svg>
